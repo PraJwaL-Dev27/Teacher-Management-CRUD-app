@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Management</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Teacher Management</h2>
+
+    <!-- ADD / EDIT FORM -->
+    <form id="form">
+        <input type="hidden" id="id">
+        <input id="teacherName" placeholder="Teacher Name">
+        <input id="teacherSubject" placeholder="Subject">
+
+        <button id="submitBtn">Add</button>
+
+    </form>
+
+    <!-- TABLE -->
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+</div>
+
+<script src="/js/teacher.js"></script>
+</body>
+</html>
